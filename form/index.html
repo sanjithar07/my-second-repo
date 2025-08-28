@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Registration Form</h2>
+        <form id="regForm" onsubmit="return validateForm()">
+            <table>
+                <tr>
+                    <td>Full Name:</td>
+                    <td>
+                        <input type="text" id="fullname" name="fullname" oninput="liveValidate(this)">
+                        <span class="error" id="fullnameError"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Email:</td>
+                    <td>
+                        <input type="email" id="email" name="email" oninput="liveValidate(this)">
+                        <span class="error" id="emailError"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Password:</td>
+                    <td>
+                        <input type="password" id="password" name="password" oninput="liveValidate(this)">
+                        <span class="error" id="passwordError"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Confirm Password:</td>
+                    <td>
+                        <input type="password" id="confirmpassword" name="confirmpassword" oninput="liveValidate(this)">
+                        <span class="error" id="confirmpasswordError"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="female"> Female
+                        <span class="error" id="genderError"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Date of Birth:</td>
+                    <td>
+                        <input type="date" id="dob" name="dob" oninput="liveValidate(this)">
+                        <span class="error" id="dobError"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Phone Number:</td>
+                    <td>
+                        <input type="tel" id="phone" name="phone" maxlength="10" oninput="liveValidate(this)">
+<span class="error" id="phoneError"></span>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>Address:</td>
+                    <td>
+                        <textarea id="address" name="address" rows="3" cols="22" oninput="liveValidate(this)"></textarea>
+                        <span class="error" id="addressError"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Course:</td>
+                    <td>
+                        <select id="course" name="course" onchange="liveValidate(this)">
+                            <option value="">Select Course</option>
+                            <option value="engineering">Engineering</option>
+                            <option value="science">Science</option>
+                            <option value="arts">Arts</option>
+                            <option value="commerce">Commerce</option>
+                        </select>
+                        <span class="error" id="courseError"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Register" class="btn">
+                        <input type="reset" value="Reset" class="btn" onclick="resetErrors()">
+                    </td>
+                </tr>
+            </table>
+        </form>
+        <p id="successMsg"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

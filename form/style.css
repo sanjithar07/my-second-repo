@@ -1,0 +1,83 @@
+/* Body Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container Styling */
+.container {
+    background-color: white;
+    padding: 25px 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    width: 470px;
+}
+
+/* Heading Styling */
+h2 {
+    text-align: center;
+    color: #2A7B9B;
+    margin-bottom: 20px;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="tel"],
+textarea,
+select {
+    width: 95%;
+    padding: 7px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    color: #000;              /* 🔹 Ensures typed text is visible */
+    background-color: #fff;   /* 🔹 White background */
+    font-size: 15px;          /* 🔹 Clear readable text */
+}
+
+
+/* Buttons */
+.btn {
+    background-color: #2A7B9B;
+    color: white;
+    padding: 8px 18px;
+    margin: 8px 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #1f5a70;
+}
+
+/* Error Message Styling */
+.error {
+    color: red;
+    font-size: 13px;
+    display: block;
+    margin-top: 2px;
+}
+
+#successMsg {
+    text-align: center;
+    color: green;
+    margin-top: 10px;
+    font-weight: bold;
+}
